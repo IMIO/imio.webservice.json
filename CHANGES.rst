@@ -6,6 +6,8 @@ Changelog
 
 - Added Trivy security scans: filesystem on every push/PR and weekly, image after its push to Harbor.
   [chris-adam]
+- Built the Docker image on the Harbor base image with uv instead of copying uv from ghcr.io, and upgraded the locked dependencies (DEVOPS-474).
+  [chris-adam]
 
 
 1.0.0 (2026-10-28)

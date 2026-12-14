@@ -1,7 +1,5 @@
-FROM harbor.imio.be/common/base:py3-ubuntu-26.04 AS builder
+FROM harbor.imio.be/common/base:py3-ubuntu-26.04-uv AS builder
 
-# TODO INFRA-6907: Replace UV copy with UV from base image on Harbor
-COPY --from=ghcr.io/astral-sh/uv:0.9.2 /uv /bin/uv
 # The venv uses the system Python 3.14 of the base image
 ENV UV_COMPILE_BYTECODE=1 \
   UV_LINK_MODE=copy \
